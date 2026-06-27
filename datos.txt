@@ -1,8 +1,0 @@
-Carrera: Diseño Multimedial
-Materia: Diseño y Programación Web I
-Turno: Mañana | Comisión: DMM3AP
-Docente: Omar Toyos
-Alumno: Juan Cruz Mazziotta
-Cuatrimestre: Tercero | Año: 2026
-
-URL: 
